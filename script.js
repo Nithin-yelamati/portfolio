@@ -130,12 +130,12 @@ $("play").addEventListener("click", () => {
   send();
 });
 
-// ---------- Voice assistant: a wave and a short exchange ----------
+// ---------- AI Agent: the coordinator picks an agent, and it answers ----------
 
 const ANSWERS = {
-  call: ["Calling now. I'll ask when he can come.", "He says 5 this evening. Shall I put it in your calendar?"],
-  file: ["Looking through your files.", "Found resume.pdf in Documents. Opening it."],
-  remind: ["Done. I'll remind you at 6.", "I'll do it even if I'm switched off."]
+  call: ["Communication agent", "Calling now. I'll ask when he can come.", "He says 5 this evening. Shall I put it in your calendar?"],
+  file: ["Laptop agent", "Looking through your files.", "Found resume.pdf in Documents. Opening it."],
+  remind: ["Daily agent", "Done. I'll remind you at 6.", "I'll do it even if I'm switched off."]
 };
 const wave = $("wave");
 const pen = wave.getContext("2d");
@@ -165,12 +165,13 @@ document.querySelector(".asks").addEventListener("click", async event => {
   if (!button) return;
   const turn = ++asked;
   const name = document.createElement("b");
-  name.textContent = "Assistant: ";
+  const [agent, ...sentences] = ANSWERS[button.dataset.ask];
+  name.textContent = `${agent}: `;
   const line = document.createTextNode("");
   $("said").replaceChildren(name, line);
   target = calm ? 0 : 1;
   frame ??= requestAnimationFrame(paintWave);
-  for (const [i, sentence] of ANSWERS[button.dataset.ask].entries()) {
+  for (const [i, sentence] of sentences.entries()) {
     if (i) await wait(1100);
     if (turn !== asked) return;
     line.data += (i ? " " : "") + sentence;

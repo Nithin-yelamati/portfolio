@@ -131,21 +131,21 @@
 
       <article class="project">
         <div class="about">
-          <h3 data-pad>Voice assistant</h3>
-          <p class="what">Runs your laptop by voice, and makes phone calls for you</p>
-          <p>It works in English, Hindi and Telugu. I'm building it with two friends, Hemanth and Jai Surya. My part is the voice: listening, speaking, and phone calls that report back.</p>
-          <p class="stack">Python, Firebase, speech and telephony</p>
+          <h3 data-pad>AI Agent</h3>
+          <p class="what">Runs your laptop, handles your day and makes phone calls for you</p>
+          <p>You speak, and a coordinator passes the job to the right agent: laptop, daily tasks or communication. It works in English, Hindi and Telugu. I'm building it with two friends, Hemanth and Jai Surya. My part is the voice and the phone calls.</p>
+          <p class="stack">Python, multi-agent system, Firebase, telephony</p>
           <p><a href="https://github.com/Nithin-yelamati/ai-agent">Read the code</a></p>
         </div>
         <div class="demo voice" id="voice">
-          <p class="demo-label">Ask it something</p>
+          <p class="demo-label">Give it a job</p>
           <div class="asks">
             <button type="button" data-ask="call">Call the electrician</button>
             <button type="button" data-ask="file">Find my resume</button>
             <button type="button" data-ask="remind">Remind me at 6</button>
           </div>
           <canvas id="wave" width="640" height="120" aria-hidden="true"></canvas>
-          <p class="said" id="said" aria-live="polite">Pick one to see how it answers.</p>
+          <p class="said" id="said" aria-live="polite">Pick one to see which agent takes it.</p>
         </div>
       </article>
 
@@ -186,6 +186,6 @@
   </main>
 
   <footer>Nithin Yelamati, Hyderabad</footer>
-  <script type="module" src="script.js?v=2"></script>
+  <script type="module" src="script.js?v=3"></script>
 </body>
 </html>
