@@ -2,242 +2,190 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Nithin Yelamati — Software Developer portfolio. Python, AI/ML, web development and automation.">
-  <title>Nithin Yelamati | Software Developer</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nithin Yelamati | Python and AI Developer, Hyderabad</title>
+  <meta name="description" content="Nithin Yelamati is a Python and AI developer in Hyderabad. He builds AI agents, developer tools and web apps, including Pariksha, ZENTRA and Nithin's Coding Lab.">
+  <meta name="author" content="Nithin Yelamati">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#bfc0bb">
+  <link rel="canonical" href="https://nithin-yelamati.github.io/portfolio/">
+  <link rel="icon" href="images/icon.png">
+  <link rel="apple-touch-icon" href="images/icon.png">
+
+  <meta property="og:type" content="profile">
+  <meta property="og:title" content="Nithin Yelamati, Python and AI Developer">
+  <meta property="og:description" content="AI agents, developer tools and web apps, made in Hyderabad.">
+  <meta property="og:url" content="https://nithin-yelamati.github.io/portfolio/">
+  <meta property="og:image" content="https://nithin-yelamati.github.io/portfolio/images/nithin-yelamati.jpg">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="1024">
+  <meta property="og:image:alt" content="Portrait of Nithin Yelamati">
+  <meta property="profile:first_name" content="Nithin">
+  <meta property="profile:last_name" content="Yelamati">
+  <meta name="twitter:card" content="summary">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://nithin-yelamati.github.io/portfolio/",
+    "name": "Nithin Yelamati",
+    "primaryImageOfPage": "https://nithin-yelamati.github.io/portfolio/images/nithin-yelamati.jpg",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Nithin Yelamati",
+      "alternateName": "Nithin-yelamati",
+      "description": "Python and AI developer in Hyderabad, India.",
+      "jobTitle": "Python and AI Developer",
+      "image": {
+        "@type": "ImageObject",
+        "url": "https://nithin-yelamati.github.io/portfolio/images/nithin-yelamati.jpg",
+        "width": 1024,
+        "height": 1024,
+        "caption": "Nithin Yelamati"
+      },
+      "url": "https://nithin-yelamati.github.io/portfolio/",
+      "address": { "@type": "PostalAddress", "addressLocality": "Hyderabad", "addressCountry": "IN" },
+      "alumniOf": { "@type": "CollegeOrUniversity", "name": "Vignan Institute of Technology and Science" },
+      "knowsAbout": ["Python", "AI agents", "Model Context Protocol", "Django", "JavaScript"],
+      "sameAs": [
+        "https://github.com/Nithin-yelamati",
+        "https://www.linkedin.com/in/nithinyelamati"
+      ]
+    }
+  }
+  </script>
+
+  <link rel="preload" href="fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
-  <div class="cursor-dot"></div>
-  <div class="cursor-ring"></div>
+  <a class="skip" href="#work">Skip to my work</a>
 
-  <header class="nav">
-    <a class="brand" href="#home"><span>N</span> Nithin.</a>
-    <nav id="navLinks">
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-      <a href="#projects">Projects</a>
-      <a href="#experience">Experience</a>
+  <header class="hero">
+    <nav aria-label="Main">
+      <a href="#work">Work</a>
+      <a href="#background">Background</a>
       <a href="#contact">Contact</a>
     </nav>
-    <a class="nav-cta" href="resume/Nithin_Yelamati_HENNGE_CV_Highlighted.pdf" download>Resume ↗</a>
-    <button class="menu-btn" aria-label="Open menu">☰</button>
+    <div class="intro">
+      <h1><span>Nithin</span> <span>Yelamati</span></h1>
+      <p>I build AI agents and tools in Python. One reviews pull requests, one answers the phone, and one teaches beginners to code.</p>
+      <p class="intro-links"><a class="button" href="#work">Try my projects</a> <a href="https://github.com/Nithin-yelamati">GitHub</a> <a href="https://www.linkedin.com/in/nithinyelamati">LinkedIn</a></p>
+    </div>
+    <picture class="portrait">
+      <source srcset="images/nithin-yelamati.webp" type="image/webp">
+      <img src="images/nithin-yelamati.jpg" width="1024" height="1024" alt="Nithin Yelamati, Python and AI developer in Hyderabad" fetchpriority="high">
+    </picture>
   </header>
 
   <main>
-    <section id="home" class="hero">
-      <div class="hero-grid"></div>
-      <div class="orb orb-one"></div>
-      <div class="orb orb-two"></div>
+    <svg class="trace" aria-hidden="true"><path class="trace-base"/><path class="trace-live"/><g class="trace-pads"></g></svg>
 
-      <div class="hero-copy reveal">
-        <div class="eyebrow"><i></i> OPEN TO SOFTWARE ENGINEERING OPPORTUNITIES</div>
-        <h1>Building useful<br><span>software with Python.</span></h1>
-        <p class="hero-text">
-          I'm <strong>Nithin Yelamati</strong>, a software developer interested in
-          Python, AI/ML, web applications, automation and intelligent systems.
-        </p>
-        <div class="hero-actions">
-          <a class="btn primary" href="#projects">Explore my work <span>↓</span></a>
-          <a class="btn secondary" href="https://github.com/Nithin-yelamati" target="_blank" rel="noopener">GitHub ↗</a>
-        </div>
-        <div class="hero-meta">
-          <span><b>Python</b> · AI/ML · Web</span>
-          <span>Based in India</span>
-        </div>
-      </div>
+    <section id="work" aria-labelledby="work-title">
+      <h2 id="work-title" data-pad>Things I've made</h2>
+      <p class="lead">Each one has a small demo. They show the idea; the real code is on GitHub.</p>
 
-      <div class="hero-terminal reveal">
-        <div class="terminal-top">
-          <span></span><span></span><span></span>
-          <small>nithin.py</small>
+      <article class="project">
+        <div class="about">
+          <h3 data-pad>Pariksha</h3>
+          <p class="what">A team of AI agents that reviews GitHub pull requests</p>
+          <p>Three specialists read the change for bugs, security and quality. A fourth agent checks their findings and throws out the false alarms before anything is posted. It runs on free AI models, through an MCP server I wrote.</p>
+          <p class="stack">Python, MCP, GitHub Actions, Groq, Gemini</p>
+          <p><a href="https://github.com/Nithin-yelamati/pariksha">Read the code</a></p>
         </div>
-        <pre><code><span class="pink">class</span> <span class="cyan">Developer</span>:
-    role = <span class="green">"Software Developer"</span>
-    focus = [
-      <span class="green">"Python"</span>,
-      <span class="green">"AI / ML"</span>,
-      <span class="green">"Web Apps"</span>
-    ]
-
-    <span class="pink">def</span> <span class="cyan">build</span>(self):
-        <span class="pink">return</span> <span class="green">"ideas → products"</span></code></pre>
-      </div>
-      <div class="scroll-hint">SCROLL TO EXPLORE <span>↓</span></div>
-    </section>
-
-    <section id="about" class="section about">
-      <div class="section-label">01 / ABOUT</div>
-      <div class="about-layout">
-        <div class="section-heading reveal">
-          <p class="mini">A little about me</p>
-          <h2>Curious mind.<br><span>Practical builder.</span></h2>
+        <div class="demo review" id="review">
+          <div class="demo-bar"><span>marks.py</span><button type="button" id="runReview">Review again</button></div>
+<pre><span class="ctx"> def average(marks):</span><span class="add">+    total = sum(marks)</span><span class="add">+    return total / len(marks)</span></pre>
+          <ul class="findings">
+            <li data-step="1"><b>Bug agent</b> <span>An empty list divides by zero here. Check for it first.</span></li>
+            <li data-step="2" class="dropped"><b>Quality agent</b> <span>Rename “total” to something longer.</span></li>
+            <li data-step="3" class="verdict"><b>Verifier</b> <span>Keep the first. Drop the second, it's only style.</span></li>
+          </ul>
         </div>
-        <div class="about-copy reveal">
-          <p>
-            I enjoy turning ideas into working software. My projects span Python
-            development, AI/ML, computer vision, browser-based applications,
-            automation and interactive web experiences.
-          </p>
-          <p>
-            I learn by building — experimenting with new technologies, solving
-            concrete problems and improving projects through iteration.
-          </p>
-          <div class="stats">
-            <div><strong>4+</strong><span>Featured projects</span></div>
-            <div><strong>Python</strong><span>Primary language</span></div>
-            <div><strong>AI/ML</strong><span>Core interest</span></div>
+      </article>
+
+      <article class="project">
+        <div class="about">
+          <h3 data-pad>ZENTRA</h3>
+          <p class="what">Turns an old Android phone into a control panel for your PC</p>
+          <p>Volume, media keys, app shortcuts and live system stats, over an encrypted connection on your own Wi-Fi. No account and no cloud. Both screens show the same code before they trust each other. It's in beta.</p>
+          <p class="stack">Kotlin, Rust, Tauri, React</p>
+          <p><a href="https://github.com/Nithin-yelamati/ZENTRA">Read the code</a></p>
+        </div>
+        <div class="demo zentra" id="zentra">
+          <div class="phone">
+            <p>Phone</p>
+            <label for="volume">Volume</label>
+            <input id="volume" type="range" min="0" max="100" value="40">
+            <button type="button" id="play" aria-pressed="false">Play</button>
+          </div>
+          <svg class="link" viewBox="0 0 60 20" aria-hidden="true"><path d="M0 10H60"/><circle r="3" cy="10" cx="0"/></svg>
+          <div class="pc">
+            <p>PC</p>
+            <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <p class="pc-state" aria-live="polite"><span id="pcState">Paused</span>, volume <span id="pcVolume">40</span></p>
           </div>
         </div>
-      </div>
-    </section>
+      </article>
 
-    <section id="skills" class="section skills">
-      <div class="section-label">02 / TOOLKIT</div>
-      <div class="section-heading reveal">
-        <p class="mini">Technologies I work with</p>
-        <h2>Tools for turning<br><span>ideas into software.</span></h2>
-      </div>
-      <div class="skill-grid">
-        <article class="skill-card reveal"><span class="num">01</span><h3>Languages</h3><p>Python · Java</p></article>
-        <article class="skill-card reveal"><span class="num">02</span><h3>AI / ML</h3><p>Machine Learning · Generative AI · LLMs · Transformers · Embeddings · Computer Vision</p></article>
-        <article class="skill-card reveal"><span class="num">03</span><h3>Web</h3><p>Django · Streamlit · HTML · CSS · JavaScript</p></article>
-        <article class="skill-card reveal"><span class="num">04</span><h3>Data & Tools</h3><p>SQL · SQLite · Git · GitHub · Firebase · WebAssembly</p></article>
-      </div>
-    </section>
-
-    <section id="projects" class="section projects">
-      <div class="section-label">03 / SELECTED WORK</div>
-      <div class="section-heading reveal">
-        <p class="mini">Things I've built</p>
-        <h2>Projects that show<br><span>how I think.</span></h2>
-      </div>
-
-      <div class="project-list">
-        <article class="project-card featured reveal">
-          <div class="project-number">01</div>
-          <div class="project-content">
-            <span class="tag">Django · Python · OpenCV · Firebase</span>
-            <h3>VITS Academic Management System</h3>
-            <p>A college academic management platform covering role-based access, academic workflows, dashboards, attendance, reporting, authentication and computer-vision-based attendance functionality.</p>
-            <div class="project-tools"><span>Django</span><span>SQLite</span><span>OpenCV</span><span>Firebase</span></div>
+      <article class="project">
+        <div class="about">
+          <h3 data-pad>Voice assistant</h3>
+          <p class="what">Runs your laptop by voice, and makes phone calls for you</p>
+          <p>It works in English, Hindi and Telugu. I'm building it with two friends, Hemanth and Jai Surya. My part is the voice: listening, speaking, and phone calls that report back.</p>
+          <p class="stack">Python, Firebase, speech and telephony</p>
+          <p><a href="https://github.com/Nithin-yelamati/ai-agent">Read the code</a></p>
+        </div>
+        <div class="demo voice" id="voice">
+          <p class="demo-label">Ask it something</p>
+          <div class="asks">
+            <button type="button" data-ask="call">Call the electrician</button>
+            <button type="button" data-ask="file">Find my resume</button>
+            <button type="button" data-ask="remind">Remind me at 6</button>
           </div>
-          <a class="project-link" href="https://github.com/Nithin-yelamati/vits-ams" target="_blank" rel="noopener">View GitHub ↗</a>
-        </article>
+          <canvas id="wave" width="640" height="120" aria-hidden="true"></canvas>
+          <p class="said" id="said" aria-live="polite">Pick one to see how it answers.</p>
+        </div>
+      </article>
 
-        <article class="project-card reveal">
-          <div class="project-number">02</div>
-          <div class="project-content">
-            <span class="tag">HTML · CSS · JavaScript · Firebase</span>
-            <h3>Nithin’s Coding Lab</h3>
-            <p>A browser-based coding practice platform with authentication, coding workflows, progress tracking features and a responsive interface.</p>
-            <div class="project-tools"><span>JavaScript</span><span>Firebase</span><span>GitHub Pages</span></div>
-          </div>
-          <a class="project-link" href="https://nithin-yelamati.github.io/nithins-coding-lab/" target="_blank" rel="noopener">Live Demo ↗</a>
-        </article>
+      <article class="project">
+        <div class="about">
+          <h3 data-pad>Nithin's Coding Lab</h3>
+          <p class="what">Python practice that runs entirely in the browser</p>
+          <p>90 problems, from a first print() to graphs and dynamic programming, checked against hidden tests. Progress is drawn as a <span lang="te">ముగ్గు</span> (muggu), the pattern drawn at Telugu doorsteps.</p>
+          <p class="stack">JavaScript, WebAssembly, Firebase</p>
+          <p><a href="https://nithin-yelamati.github.io/nithins-coding-lab/">Open the live site</a> <a href="https://github.com/Nithin-yelamati/nithins-coding-lab">Read the code</a></p>
+        </div>
+        <div class="demo lab">
+          <div id="labMuggu"></div>
+          <label for="solved"><output id="solvedCount" for="solved">36</output> of 90 solved</label>
+          <input id="solved" type="range" min="0" max="90" value="36">
+        </div>
+      </article>
 
-        <article class="project-card reveal">
-          <div class="project-number">03</div>
-          <div class="project-content">
-            <span class="tag">Python · TTS · Streamlit</span>
-            <h3>EchoVerse</h3>
-            <p>An audiobook creation tool using a text-to-speech pipeline with preprocessing and prompt tuning for interactive generation workflows.</p>
-            <div class="project-tools"><span>Python</span><span>TTS Models</span><span>Streamlit</span></div>
-          </div>
-          <a class="project-link" href="https://github.com/Nithin-yelamati" target="_blank" rel="noopener">GitHub ↗</a>
-        </article>
-
-        <article class="project-card reveal">
-          <div class="project-number">04</div>
-          <div class="project-content">
-            <span class="tag">JavaScript · WebAssembly · HTML/CSS</span>
-            <h3>Secure Client-Side Python Coding Platform</h3>
-            <p>A serverless Python execution environment designed to run entirely in the browser using WebAssembly-based sandboxing.</p>
-            <div class="project-tools"><span>WebAssembly</span><span>JavaScript</span><span>Browser</span></div>
-          </div>
-          <a class="project-link" href="https://github.com/Nithin-yelamati" target="_blank" rel="noopener">GitHub ↗</a>
-        </article>
-      </div>
+      <p class="earlier">Before these, my final-year project was the <a href="https://github.com/Nithin-yelamati/vits-ams">VITS Academic Management System</a>: a Django app for attendance, exams, fees and placements, with face login for students.</p>
     </section>
 
-    <section id="experience" class="section experience">
-      <div class="section-label">04 / EXPERIENCE</div>
-      <div class="timeline">
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-date">INTERNSHIP</div>
-          <h3>Developer Intern — Swecha, IIIT Hyderabad</h3>
-          <p>Developed Python-based automation workflows involving LLM and vision-oriented techniques. Gained hands-on experience with generative-AI workflows, chatbot development, model integration and prompt-driven application development.</p>
-        </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-dot"></div>
-          <div class="timeline-date">VIRTUAL INTERNSHIP</div>
-          <h3>Deloitte — Forage Platform</h3>
-          <p>Completed industry-based tasks involving problem-solving, data analysis and business case evaluations.</p>
-        </div>
-      </div>
+    <section id="background" aria-labelledby="background-title">
+      <h2 id="background-title" data-pad>How I got here</h2>
+      <p class="lead">My degree is in electronics. My work is in software.</p>
+      <dl class="path">
+        <div><dt>2026</dt><dd><strong>Web Development Intern, matriXO</strong><span>March to September, Hyderabad</span></dd></div>
+        <div><dt>2025</dt><dd><strong>AI Developer Intern, Swecha Telangana</strong><span>August to November. Python automation with language and vision models, and chatbots.</span></dd></div>
+        <div><dt>2022–26</dt><dd><strong>B.Tech, Electronics and Communication Engineering</strong><span>Vignan Institute of Technology and Science</span></dd></div>
+      </dl>
     </section>
 
-    <section class="section education">
-      <div class="section-label">05 / EDUCATION</div>
-      <div class="edu-card reveal">
-        <div>
-          <span class="tag">2022 — 2026</span>
-          <h3>Vignan Institute of Technology and Science</h3>
-          <p>B.Tech — Electronics & Communication Engineering</p>
-        </div>
-        <strong>7.0 / 10</strong>
-      </div>
-      <div class="edu-card reveal">
-        <div>
-          <span class="tag">2020 — 2022</span>
-          <h3>Narayana Junior College</h3>
-          <p>Intermediate — MPC</p>
-        </div>
-        <strong>691 / 1000</strong>
-      </div>
-      <div class="edu-card reveal">
-        <div>
-          <span class="tag">2019 — 2020</span>
-          <h3>Santhi Nikethan Talent School</h3>
-          <p>SSC</p>
-        </div>
-        <strong>8.8 GPA</strong>
-      </div>
-    </section>
-
-    <section class="section certifications">
-      <div class="section-label">06 / CERTIFICATIONS</div>
-      <div class="cert-grid">
-        <div class="cert-card reveal"><span>01</span><h3>Java Essentials</h3><p>Infosys Springboard · February 2025</p></div>
-        <div class="cert-card reveal"><span>02</span><h3>Python for Data Science</h3><p>Great Learning · July 2023</p></div>
-      </div>
-    </section>
-
-    <section id="contact" class="contact-section">
-      <div class="contact-glow"></div>
-      <div class="section-label">07 / CONTACT</div>
-      <div class="contact-inner reveal">
-        <p class="mini">Have an opportunity?</p>
-        <h2>Let's build something<br><span>useful together.</span></h2>
-        <p>I'm open to software engineering, Python, AI/ML and related opportunities.</p>
-        <div class="contact-actions">
-          <a class="btn primary" href="mailto:nithinyelamati621@gmail.com">Email me ↗</a>
-          <a class="btn secondary" href="https://www.linkedin.com/in/nithin-yelamati-273513290/" target="_blank" rel="noopener">LinkedIn ↗</a>
-          <a class="btn secondary" href="https://github.com/Nithin-yelamati" target="_blank" rel="noopener">GitHub ↗</a>
-        </div>
-      </div>
+    <section id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title" data-pad>Let's talk</h2>
+      <p class="lead">I'm looking for software and AI roles. Tell me what you're building.</p>
+      <p class="reach"><a class="email" href="mailto:nithinyelamati621@gmail.com">nithinyelamati621@gmail.com</a> <button type="button" id="copyEmail">Copy</button></p>
+      <p class="intro-links"><a href="https://github.com/Nithin-yelamati">GitHub</a> <a href="https://www.linkedin.com/in/nithinyelamati">LinkedIn</a></p>
     </section>
   </main>
 
-  <footer>
-    <span>© 2026 Nithin Yelamati</span>
-    <span>Built with HTML · CSS · JavaScript</span>
-  </footer>
-
-  <script src="script.js"></script>
+  <footer>Nithin Yelamati, Hyderabad</footer>
+  <script type="module" src="script.js?v=2"></script>
 </body>
 </html>
